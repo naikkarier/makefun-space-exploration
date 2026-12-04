@@ -1,0 +1,30 @@
+/* Farlight Cartographer page frame: the chart fills the window, deep navy
+   behind it, and the canvas keeps its 1280 by 800 survey proportions. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #04061a;
+  font-family: system-ui, sans-serif;
+}
+
+#chart {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
